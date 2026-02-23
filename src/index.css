@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+    --primary-purple: #4B0082;
+    --secondary-purple: #6A1B9A;
+    --accent-purple: #9C27B0;
+    --deep-purple: #2E004B;
+    --light-purple: #F3E5F5;
+
+    --bg-cream: #FFFDE7;
+    --bg-white: #FFFFFF;
+
+    --text-dark: #1A1A1A;
+    --text-muted: #555555;
+    --text-white: #FFFFFF;
+
+    --accent-orange: #FFAB40;
+    --accent-blue: #2196F3;
+    --accent-green: #4CAF50;
+
+    --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+@theme {
+    --color-primary-purple: var(--primary-purple);
+    --color-secondary-purple: var(--secondary-purple);
+    --color-accent-purple: var(--accent-purple);
+    --color-deep-purple: var(--deep-purple);
+    --color-light-purple: var(--light-purple);
+    --color-cream: var(--bg-cream);
+    --color-accent-orange: var(--accent-orange);
+    --color-accent-blue: var(--accent-blue);
+    --color-accent-green: var(--accent-green);
+    --color-text-dark: var(--text-dark);
+    --color-text-muted: var(--text-muted);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section-padding {
+    @apply py-20;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade {
+    animation: fadeIn 0.8s ease forwards;
+}
